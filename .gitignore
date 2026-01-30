@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+
+# Data (optional – uncomment if large)
+# Data/Raw/
+# Data/Processed/
+
+# Logs
+*.log
